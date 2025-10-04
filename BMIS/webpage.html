@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC Equity | Private Equity Investment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #002c5f; /* Dark Blue - Common PE color */
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #a0c4ff; /* Lighter blue on hover */
+        }
+        .hero {
+            background: url(OfficeBuilding.webp) no-repeat center center/cover; /* Replace with your image URL */
+            color: white;
+            text-align: center;
+            padding: 150px 5%;
+            background-color: rgba(0, 0, 0, 0.6); /* Fallback dark background */
+        }
+        .hero h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px #000000;
+        }
+        .hero p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            text-shadow: 1px 1px 3px #000000;
+        }
+        .section {
+            padding: 60px 5%;
+            text-align: center;
+        }
+        .section h3 {
+            color: #002c5f;
+            font-size: 2em;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .section h3::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #002c5f;
+            margin: 10px auto 0;
+        }
+        /* What We Do */
+        .grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .grid-item {
+            flex-basis: 30%;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            border-top: 5px solid #002c5f;
+        }
+        .grid-item h4 {
+            color: #002c5f;
+        }
+
+        /* Portfolio */
+        #portfolio {
+            background-color: #e9ecef;
+        }
+        .portfolio-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            background-color: white;
+            text-align: center;
+        }
+
+        /* Team */
+        #team .grid-item {
+            border-top: 5px solid #0a9396; /* Secondary PE color */
+        }
+        .team-member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .team-member {
+            text-align: center;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: #002c5f;
+            color: white;
+        }
+        #contact a {
+            color: #a0c4ff;
+            text-decoration: none;
+        }
+        #contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 5%;
+            background-color: #222;
+            color: #aaa;
+            font-size: 0.8em;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 15px 5%;
+            }
+            header h1 {
+                margin-bottom: 10px;
+            }
+            .grid-item {
+                flex-basis: 100%;
+            }
+            .hero {
+                padding: 80px 5%;
+            }
+            .hero h2 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CC Equity</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#strategy">Strategy</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Driving Value Through Strategic Investment</h2>
+        <p>A leading private equity firm focused on middle-market buyouts and growth equity in the real estate, healthcare, and tech sectors.</p>
+        <a href="#strategy" style="background-color: #a0c4ff; color: #002c5f; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 5px;">Our Investment Approach</a>
+    </div>
+
+    <section id="strategy" class="section">
+        <h3>Our Core Strategy</h3>
+        <div class="grid">
+            <div class="grid-item">
+                <h4>Middle-Market Focus</h4>
+                <p>We target established, profitable companies with enterprise values between \$50M and \$500M.</p>
+            </div>
+            <div class="grid-item">
+                <h4>Operational Excellence</h4>
+                <p>Our hands-on approach involves partnering with management to implement proven operational improvements.</p>
+            </div>
+            <div class="grid-item">
+                <h4>Growth Capital</h4>
+                <p>Providing the necessary capital and strategic guidance to unlock next-level growth and market expansion.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <h3>Selected Portfolio Companies</h3>
+        <div class="grid">
+            <div class="portfolio-item grid-item">
+                <h4>TechCorp Solutions</h4>
+                <p>Industry: Software | Investment Year: 2021</p>
+            </div>
+            <div class="portfolio-item grid-item">
+                <h4>Global Manufacturing Inc.</h4>
+                <p>Industry: Industrial | Investment Year: 2019</p>
+            </div>
+            <div class="portfolio-item grid-item">
+                <h4>Health Innovations Co.</h4>
+                <p>Industry: Healthcare | Investment Year: 2022</p>
+            </div>
+        </div>
+        <p style="margin-top: 40px;"><a href="#" style="color: #002c5f; font-weight: bold;">View Full Portfolio ></a></p>
+    </section>
+
+    <section id="team" class="section">
+        <h3>Meet the Leadership</h3>
+        <div class="grid">
+            <div class="team-member grid-item">
+                <img src="placeholder-image-for-person1.jpg" alt="Partner 1">
+                <h4>Caden Clouthier</h4>
+                <p>CEO | 20+ years in finance</p>
+            </div>
+            <div class="team-member grid-item">
+                <img src="placeholder-image-for-person2.jpg" alt="Partner 2">
+                <h4>Denton Bench</h4>
+                <p>CCO | Head of Operations</p>
+            </div>
+            <div class="team-member grid-item">
+                <img src="placeholder-image-for-person3.jpg" alt="Partner 3">
+                <h4>Michael Gifford</h4>
+                <p>Partner | Investment Committee</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h3>Contact Us</h3>
+        <p>We are always seeking new investment opportunities and partnerships. Please reach out to our team.</p>
+        <p>Email: <a href="mailto:info@firmname.com">ccequity@gmail.com</a></p>
+        <p>Phone: (555) 123-4567</p>
+        <p>Address: 123 Investment Blvd, Suite 400, New York, NY 10001</p>
+    </section>
+
+    <footer>
+        &copy; 2024 CC Equity Private Equity. All Rights Reserved. | <a href="#" style="color: #aaa;">Disclaimer</a>
+    </footer>
+
+</body>
+</html>
